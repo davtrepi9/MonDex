@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-07T12:51:31.396691Z",
+  "updated_at": "2026-12-14T18:44:25.036191Z",
   "files": {
     "natures.json": {
       "size": 4255,
-      "modified": "2026-12-07T12:50:59.484302Z"
+      "modified": "2026-12-14T18:43:37.313403Z"
     },
     "pokemon_movesets.json": {
       "size": 7084453,
-      "modified": "2026-12-07T12:50:59.493302Z"
+      "modified": "2026-12-14T18:43:37.325403Z"
     },
     "pokedex_data.json": {
       "size": 1254306,
-      "modified": "2026-12-07T12:50:59.486301Z"
+      "modified": "2026-12-14T18:43:37.315403Z"
     },
     "champions_data.json": {
-      "size": 27878,
-      "modified": "2026-12-07T12:51:31.396513Z"
+      "size": 27849,
+      "modified": "2026-12-14T18:44:25.035755Z"
     },
     "champions_teams.json": {
       "size": 2,
-      "modified": "2026-12-07T12:51:31.396616Z"
+      "modified": "2026-12-14T18:44:25.035992Z"
     },
     "items.json": {
       "size": 685727,
-      "modified": "2026-12-07T12:50:59.482811Z"
+      "modified": "2026-12-14T18:43:37.312590Z"
     },
     "abilities.json": {
       "size": 83186,
-      "modified": "2026-12-07T12:50:59.482268Z"
+      "modified": "2026-12-14T18:43:37.311403Z"
     },
     "moves.json": {
       "size": 527220,
-      "modified": "2026-12-07T12:50:59.484302Z"
+      "modified": "2026-12-14T18:43:37.313403Z"
     },
     "ev_spreads.json": {
       "size": 10850,
-      "modified": "2026-12-07T12:51:31.396665Z"
+      "modified": "2026-12-14T18:44:25.036157Z"
     }
   }
 }
